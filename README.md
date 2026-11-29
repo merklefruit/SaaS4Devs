@@ -686,6 +686,7 @@ Most of these tools offer great free plans (up to 50k$ processed for free).
 - [BrandShield](https://brand.shipbastion.com): Check SaaS domain availability across 78 TLDs, RDAP aftermarket records, and USPTO trademark collisions — free
 - [InboxShield](https://inbox.shipbastion.com): Audit SPF 10-lookup budgets, RFC 7489 DMARC policies, DKIM, BIMI, and MTA-STS email authentication — free scan, $2 one-time fix pack
 - [Growf AI](https://www.growf.io/) - AI-powered marketing consultant that helps you research your audience, create campaigns, content and ads - free trial, starts at 199€/mo.
+- [AdVariq](https://advariq.com): AI-powered ad creative and promotional banner generator for solo founders and marketers — free trial, starts at 29 USD/month
 
 
 ### Complete Full-stack Boilerplates
