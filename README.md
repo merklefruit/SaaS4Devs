@@ -688,6 +688,7 @@ Most of these tools offer great free plans (up to 50k$ processed for free).
 - [Growf AI](https://www.growf.io/) - AI-powered marketing consultant that helps you research your audience, create campaigns, content and ads - free trial, starts at 199€/mo.
 - [Muscula](https://muscula.com) - AI-powered error monitoring, centralized logging, uptime monitoring, and debugging platform for developers and SaaS teams, with a Free Forever plan for one website or app, Business ($14/mo), and Self Hosted plans.
 - [AdVariq](https://advariq.com): AI-powered ad creative and promotional banner generator for solo founders and marketers — free trial, starts at 29 USD/month
+- [LogBrew](https://logbrew.co): Application monitoring with error tracking, logs, and traces in one tool, plus an MCP server so any AI coding agent can read production errors and find the cause. Generous free tier, no card needed
 
 
 ### Complete Full-stack Boilerplates
