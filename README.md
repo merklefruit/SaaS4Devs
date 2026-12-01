@@ -945,6 +945,7 @@ Keeping that in consideration, here are the best books for devs trying to make i
 - [The SaaS CFO](https://www.thesaascfo.com): One of the best blogs for SaaS metrics and forecasting.
 - [All that SaaS](https://allthatsaas.com): A blog dedicated to everything about SaaS: Roundups, Product Reviews, Interviews, Tips, & Insights.
 - [Rick Blyth](https://rickblyth.com): Advice and tips on getting started with Micro SaaS, Passive Income, Quit Your Job, Chrome Extensions and more.
+- [ExtraHustles](https://extrahustles.com/): practical side-hustle breakdowns that price gig apps, freelancing, and passive projects by real take-home per hour.
 
 ---
 
