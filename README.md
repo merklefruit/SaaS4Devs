@@ -688,7 +688,7 @@ Most of these tools offer great free plans (up to 50k$ processed for free).
 - [Growf AI](https://www.growf.io/) - AI-powered marketing consultant that helps you research your audience, create campaigns, content and ads - free trial, starts at 199€/mo.
 - [Muscula](https://muscula.com) - AI-powered error monitoring, centralized logging, uptime monitoring, and debugging platform for developers and SaaS teams, with a Free Forever plan for one website or app, Business ($14/mo), and Self Hosted plans.
 - [AdVariq](https://advariq.com): AI-powered ad creative and promotional banner generator for solo founders and marketers — free trial, starts at 29 USD/month
-
+- [LLCformation.Now](https://llcformation.now/): What forming and keeping a US LLC or C-corp really costs a founder outside the US, state by state (filing fee, annual report, registered agent, EIN without an SSN, Form 5472), with formation services' totals compared — free
 
 ### Complete Full-stack Boilerplates
 
