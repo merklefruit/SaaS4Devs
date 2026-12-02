@@ -688,6 +688,7 @@ Most of these tools offer great free plans (up to 50k$ processed for free).
 - [Growf AI](https://www.growf.io/) - AI-powered marketing consultant that helps you research your audience, create campaigns, content and ads - free trial, starts at 199€/mo.
 - [Muscula](https://muscula.com) - AI-powered error monitoring, centralized logging, uptime monitoring, and debugging platform for developers and SaaS teams, with a Free Forever plan for one website or app, Business ($14/mo), and Self Hosted plans.
 - [AdVariq](https://advariq.com): AI-powered ad creative and promotional banner generator for solo founders and marketers — free trial, starts at 29 USD/month
+- [FeeSlate](https://feeslate.com/): Free, source-cited U.S. payment processing (Stripe, PayPal, Square, credit cards) and e-commerce/marketplace fee calculators with reverse target-payout pricing — free, no signup
 
 
 ### Complete Full-stack Boilerplates
