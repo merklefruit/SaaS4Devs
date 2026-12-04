@@ -689,6 +689,8 @@ Most of these tools offer great free plans (up to 50k$ processed for free).
 - [Muscula](https://muscula.com) - AI-powered error monitoring, centralized logging, uptime monitoring, and debugging platform for developers and SaaS teams, with a Free Forever plan for one website or app, Business ($14/mo), and Self Hosted plans.
 - [AdVariq](https://advariq.com): AI-powered ad creative and promotional banner generator for solo founders and marketers — free trial, starts at 29 USD/month
 - [FirstSale.ai](https://firstsale.ai/): Browser-based launch planner with AI prompts for choosing a niche, validating demand, and launching a first small digital product - free first phase, full blueprint as a monthly subscription
+- [LLCformation.cc](https://llcformation.cc/): What forming and keeping a US LLC or C-corp really costs a founder outside the US, state by state (filing fee, annual report, registered agent, EIN without an SSN, Form 5472), with formation services' totals compared — free
+- [12happy](https://www.12hpy.com/): Uptime monitoring and status pages for websites, APIs and cron jobs; every failure is confirmed from a second location before alerting — free plan, Pro from 12$/mo
 
 
 ### Complete Full-stack Boilerplates
