@@ -694,6 +694,7 @@ Most of these tools offer great free plans (up to 50k$ processed for free).
 - [12happy](https://www.12hpy.com/): Uptime monitoring and status pages for websites, APIs and cron jobs; every failure is confirmed from a second location before alerting — free plan, Pro from 12$/mo
 - [Free LLM API Hub](https://freellmapihub.com): Open list of LLM APIs with a free tier or trial credits, for adding AI features to a product before paying for one; limits and card requirements per entry — free
 - [MimikFlow](https://mimikflow.com/): AI SDR for B2B founders: finds hot leads (buying signals, post engagers, profile visitors), follows up on LinkedIn, email and WhatsApp, and an AI setter books the meetings — 14-day free trial, starts at 97€/mo
+- [Apps66 Exact-KB Image Compressor](https://apps66.com/compress-to-size): Browser-local HTML5 Canvas image compressor using binary search and graceful downscaling to fit strict 20 KB to 500 KB budgets without uploads (MIT core at github.com/PeakProductivity/canvas-exact-kb) - free up to 5 images/batch, Pro $4.99 7-day pass or $9/mo.
 
 
 ### Complete Full-stack Boilerplates
