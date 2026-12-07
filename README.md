@@ -661,6 +661,7 @@ Most of these tools offer great free plans (up to 50k$ processed for free).
 - [Stripe](http://www.stripe.com): the Ferrari of online payment platforms. Requires some work to set up — free plan
 - [Invoicycle](https://invoicycle.com/): Free online invoicing and recurring billing software with automated payment tracking and client billing portals — free plan
 - [Paddle](https://paddle.com/): also handles VAT for European countries — % fee
+- [Pocketsflow](https://www.pocketsflow.com/): merchant of record for subscriptions, software licenses and digital products. Handles sales tax and VAT in 130+ countries and pays out to sellers in 160+ countries — % fee
 - [AgentaOS](https://agentaos.ai/): merchant of record that handles VAT where it applies and pays out to your bank in EUR or USD, no company needed — % fee
 - [Chargebee](https://www.chargebee.com/): revenue operation for SaaS — free plan
 - [Billsby](https://www.billsby.com/): easy and accurate billing — free plan
