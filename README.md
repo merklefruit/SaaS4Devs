@@ -695,6 +695,7 @@ Most of these tools offer great free plans (up to 50k$ processed for free).
 - [12happy](https://www.12hpy.com/): Uptime monitoring and status pages for websites, APIs and cron jobs; every failure is confirmed from a second location before alerting — free plan, Pro from 12$/mo
 - [Free LLM API Hub](https://freellmapihub.com): Open list of LLM APIs with a free tier or trial credits, for adding AI features to a product before paying for one; limits and card requirements per entry — free
 - [MimikFlow](https://mimikflow.com/): AI SDR for B2B founders: finds hot leads (buying signals, post engagers, profile visitors), follows up on LinkedIn, email and WhatsApp, and an AI setter books the meetings — 14-day free trial, starts at 97€/mo
+- [NicheRadar](https://nicheradar.lumorb.com/reports/b2b-saas-niches-2026): B2B/SaaS blue-ocean niche radar, competitor gap benchmarks, and structured ICP briefs with a free public 2026 report, OpenAPI JSON feed, and no-auth Streamable HTTP MCP endpoint (`https://nicheradar.lumorb.com/mcp`) — free public report & MCP, paid agency plans from $99/mo
 
 
 ### Complete Full-stack Boilerplates
