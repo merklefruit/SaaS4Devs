@@ -695,6 +695,7 @@ Most of these tools offer great free plans (up to 50k$ processed for free).
 - [12happy](https://www.12hpy.com/): Uptime monitoring and status pages for websites, APIs and cron jobs; every failure is confirmed from a second location before alerting — free plan, Pro from 12$/mo
 - [Free LLM API Hub](https://freellmapihub.com): Open list of LLM APIs with a free tier or trial credits, for adding AI features to a product before paying for one; limits and card requirements per entry — free
 - [MimikFlow](https://mimikflow.com/): AI SDR for B2B founders: finds hot leads (buying signals, post engagers, profile visitors), follows up on LinkedIn, email and WhatsApp, and an AI setter books the meetings — 14-day free trial, starts at 97€/mo
+- [LogBrew](https://logbrew.co): Application monitoring with error tracking, logs, and traces in one tool, plus an MCP server so any AI coding agent can read production errors and find the cause. Generous free tier, no card needed
 
 
 ### Complete Full-stack Boilerplates
