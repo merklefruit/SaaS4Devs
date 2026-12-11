@@ -661,6 +661,7 @@ Most of these tools offer great free plans (up to 50k$ processed for free).
 - [Stripe](http://www.stripe.com): the Ferrari of online payment platforms. Requires some work to set up — free plan
 - [Invoicycle](https://invoicycle.com/): Free online invoicing and recurring billing software with automated payment tracking and client billing portals — free plan
 - [Paddle](https://paddle.com/): also handles VAT for European countries — % fee
+- [Pocketsflow](https://www.pocketsflow.com/): merchant of record for subscriptions, software licenses and digital products. Handles sales tax and VAT in 130+ countries and pays out to sellers in 160+ countries — % fee
 - [AgentaOS](https://agentaos.ai/): merchant of record that handles VAT where it applies and pays out to your bank in EUR or USD, no company needed — % fee
 - [Chargebee](https://www.chargebee.com/): revenue operation for SaaS — free plan
 - [Billsby](https://www.billsby.com/): easy and accurate billing — free plan
@@ -688,6 +689,12 @@ Most of these tools offer great free plans (up to 50k$ processed for free).
 - [Growf AI](https://www.growf.io/) - AI-powered marketing consultant that helps you research your audience, create campaigns, content and ads - free trial, starts at 199€/mo.
 - [Muscula](https://muscula.com) - AI-powered error monitoring, centralized logging, uptime monitoring, and debugging platform for developers and SaaS teams, with a Free Forever plan for one website or app, Business ($14/mo), and Self Hosted plans.
 - [AdVariq](https://advariq.com): AI-powered ad creative and promotional banner generator for solo founders and marketers — free trial, starts at 29 USD/month
+- [FeeSlate](https://feeslate.com/): Free, source-cited U.S. payment processing (Stripe, PayPal, Square, credit cards) and e-commerce/marketplace fee calculators with reverse target-payout pricing — free, no signup
+- [FirstSale.ai](https://firstsale.ai/): Browser-based launch planner with AI prompts for choosing a niche, validating demand, and launching a first small digital product - free first phase, full blueprint as a monthly subscription
+- [LLCformation.cc](https://llcformation.cc/): What forming and keeping a US LLC or C-corp really costs a founder outside the US, state by state (filing fee, annual report, registered agent, EIN without an SSN, Form 5472), with formation services' totals compared — free
+- [12happy](https://www.12hpy.com/): Uptime monitoring and status pages for websites, APIs and cron jobs; every failure is confirmed from a second location before alerting — free plan, Pro from 12$/mo
+- [Free LLM API Hub](https://freellmapihub.com): Open list of LLM APIs with a free tier or trial credits, for adding AI features to a product before paying for one; limits and card requirements per entry — free
+- [MimikFlow](https://mimikflow.com/): AI SDR for B2B founders: finds hot leads (buying signals, post engagers, profile visitors), follows up on LinkedIn, email and WhatsApp, and an AI setter books the meetings — 14-day free trial, starts at 97€/mo
 - [LogBrew](https://logbrew.co): Application monitoring with error tracking, logs, and traces in one tool, plus an MCP server so any AI coding agent can read production errors and find the cause. Generous free tier, no card needed
 
 
@@ -946,6 +953,7 @@ Keeping that in consideration, here are the best books for devs trying to make i
 - [The SaaS CFO](https://www.thesaascfo.com): One of the best blogs for SaaS metrics and forecasting.
 - [All that SaaS](https://allthatsaas.com): A blog dedicated to everything about SaaS: Roundups, Product Reviews, Interviews, Tips, & Insights.
 - [Rick Blyth](https://rickblyth.com): Advice and tips on getting started with Micro SaaS, Passive Income, Quit Your Job, Chrome Extensions and more.
+- [ExtraHustles](https://extrahustles.com/): practical side-hustle breakdowns that price gig apps, freelancing, and passive projects by real take-home per hour.
 
 ---
 
