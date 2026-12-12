@@ -581,6 +581,7 @@ If you're a web developer you can probably spin up a decent-looking landing page
   Price: free trial + 12$/mo
 - [Unicorn Platform](http://unicornplatform.com): simple landing page builder focused on SaaS. Free trial + 8$/mo.
 - [Windframe](https://www.devwares.com/windframe/): Visual builder for tailwind css for rapidly building and prototyping components, websites and webpages. Free trial + 25$/mo.
+- [Kite](https://kite.new): collaborative design canvas where your AI agents (Claude, Cursor, Codex) draw editable landing page layouts with you through a hosted MCP server, then copy any frame as HTML, React or Tailwind. Free plan + 16$/mo per editor (yearly).
 
 ### Landing page Templates
 
@@ -648,6 +649,7 @@ Getting feedback early on is crucial for your SaaS business. Here's a list of fe
 - [Upvoty](https://www.upvoty.com): Instant feedback, changelog & dashboard - starts at 15$/mo
 - [Noora](https://noorahq.com): centralized product feedback solution to collect and act on feedback from customers — starts at 9$/mo
 - [Loopliz](https://loopliz.com): Product voting, feedback, bug reporting, and roadmaps - starts at 12$/mo
+- [Pulse](https://pulsecorp.co): AI-moderated market research platform that runs customer interviews at scale — free trial
 
 ### Recurring Payment Platforms
 
@@ -657,7 +659,10 @@ Many developers choose a ready-made solution to handle payments because there ar
 Most of these tools offer great free plans (up to 50k$ processed for free).
 
 - [Stripe](http://www.stripe.com): the Ferrari of online payment platforms. Requires some work to set up — free plan
+- [Invoicycle](https://invoicycle.com/): Free online invoicing and recurring billing software with automated payment tracking and client billing portals — free plan
 - [Paddle](https://paddle.com/): also handles VAT for European countries — % fee
+- [Pocketsflow](https://www.pocketsflow.com/): merchant of record for subscriptions, software licenses and digital products. Handles sales tax and VAT in 130+ countries and pays out to sellers in 160+ countries — % fee
+- [AgentaOS](https://agentaos.ai/): merchant of record that handles VAT where it applies and pays out to your bank in EUR or USD, no company needed — % fee
 - [Chargebee](https://www.chargebee.com/): revenue operation for SaaS — free plan
 - [Billsby](https://www.billsby.com/): easy and accurate billing — free plan
 - [Superpayit](https://superpayit.com/): built on top of Stripe to be easier to use. — % fee
@@ -673,13 +678,24 @@ Most of these tools offer great free plans (up to 50k$ processed for free).
 - [ChartMogul](https://chartmogul.com): Subscription analytics, revenue recognition — free plan
 - [LoginRadius](https://www.loginradius.com): User Authentication Solution — free plan
 - [Wistia](https://wistia.com/): Display marketing videos on your website — free plan
+- [HumanPen](https://humanpen.net/): Document-level AI humanize (DOCX/PPTX/TXT), translation (12 languages), condensing, citation format correction (12 styles), and research project workflows — 100 signup credits + credit-based pricing
 - [Notion](https://www.notion.so/): All-in-one workspace. Notes, checklists, timelines, etc. — free plan
 - [Quaderno](https://quaderno.io): Simple Worldwide Sales Tax Reporting, handles invoices & VAT — starts at 50$/mo
 - [HelpHero](https://helphero.co): No-code intuitive user onboarding tours — starts at 25$/mo
 - [GetTerms](https://getterms.io): A simple privacy policy generator for businesses — free plan
 - [ShipLegal](https://ship-legal.vercel.app): Generate privacy policies, terms of service & cookie policies for SaaS products. AI/LLM clauses, GDPR/CCPA — free plan
+- [BrandShield](https://brand.shipbastion.com): Check SaaS domain availability across 78 TLDs, RDAP aftermarket records, and USPTO trademark collisions — free
+- [InboxShield](https://inbox.shipbastion.com): Audit SPF 10-lookup budgets, RFC 7489 DMARC policies, DKIM, BIMI, and MTA-STS email authentication — free scan, $2 one-time fix pack
 - [Growf AI](https://www.growf.io/) - AI-powered marketing consultant that helps you research your audience, create campaigns, content and ads - free trial, starts at 199€/mo.
 - [StackData](https://greg-rg-git.github.io/stackdata-store/): SaaS pricing comparison data for 800+ tools across 15 categories — free sample + paid datasets
+- [Muscula](https://muscula.com) - AI-powered error monitoring, centralized logging, uptime monitoring, and debugging platform for developers and SaaS teams, with a Free Forever plan for one website or app, Business ($14/mo), and Self Hosted plans.
+- [AdVariq](https://advariq.com): AI-powered ad creative and promotional banner generator for solo founders and marketers — free trial, starts at 29 USD/month
+- [FeeSlate](https://feeslate.com/): Free, source-cited U.S. payment processing (Stripe, PayPal, Square, credit cards) and e-commerce/marketplace fee calculators with reverse target-payout pricing — free, no signup
+- [FirstSale.ai](https://firstsale.ai/): Browser-based launch planner with AI prompts for choosing a niche, validating demand, and launching a first small digital product - free first phase, full blueprint as a monthly subscription
+- [LLCformation.cc](https://llcformation.cc/): What forming and keeping a US LLC or C-corp really costs a founder outside the US, state by state (filing fee, annual report, registered agent, EIN without an SSN, Form 5472), with formation services' totals compared — free
+- [12happy](https://www.12hpy.com/): Uptime monitoring and status pages for websites, APIs and cron jobs; every failure is confirmed from a second location before alerting — free plan, Pro from 12$/mo
+- [Free LLM API Hub](https://freellmapihub.com): Open list of LLM APIs with a free tier or trial credits, for adding AI features to a product before paying for one; limits and card requirements per entry — free
+- [MimikFlow](https://mimikflow.com/): AI SDR for B2B founders: finds hot leads (buying signals, post engagers, profile visitors), follows up on LinkedIn, email and WhatsApp, and an AI setter books the meetings — 14-day free trial, starts at 97€/mo
 
 
 ### Complete Full-stack Boilerplates
@@ -937,6 +953,7 @@ Keeping that in consideration, here are the best books for devs trying to make i
 - [The SaaS CFO](https://www.thesaascfo.com): One of the best blogs for SaaS metrics and forecasting.
 - [All that SaaS](https://allthatsaas.com): A blog dedicated to everything about SaaS: Roundups, Product Reviews, Interviews, Tips, & Insights.
 - [Rick Blyth](https://rickblyth.com): Advice and tips on getting started with Micro SaaS, Passive Income, Quit Your Job, Chrome Extensions and more.
+- [ExtraHustles](https://extrahustles.com/): practical side-hustle breakdowns that price gig apps, freelancing, and passive projects by real take-home per hour.
 
 ---
 
