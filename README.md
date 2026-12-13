@@ -697,6 +697,8 @@ Most of these tools offer great free plans (up to 50k$ processed for free).
 - [MimikFlow](https://mimikflow.com/): AI SDR for B2B founders: finds hot leads (buying signals, post engagers, profile visitors), follows up on LinkedIn, email and WhatsApp, and an AI setter books the meetings — 14-day free trial, starts at 97€/mo
 - [secuveri](https://secuveri.com): Identity and age verification API for SaaS sign-ups: ID document and NFC chip checks, liveness selfie with face match, sanctions/PEP screening, signed webhook results, EU data hosting — free sandbox and 50 free verifications/month, age checks from CHF 0.29
 
+- [SeedTopic](https://seedtopic.com/en/home): Self-serve Reddit marketing platform for SaaS and startups with pre-post subreddit rule & flair checks, logged-out visibility verification, 48-hour retention refund guarantee, and 24/48/72h view screenshots — free sign-up and rule pre-check, pay-per-use credits (18/post, 5/comment)
+
 
 ### Complete Full-stack Boilerplates
 
