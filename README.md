@@ -696,6 +696,7 @@ Most of these tools offer great free plans (up to 50k$ processed for free).
 - [Free LLM API Hub](https://freellmapihub.com): Open list of LLM APIs with a free tier or trial credits, for adding AI features to a product before paying for one; limits and card requirements per entry — free
 - [MimikFlow](https://mimikflow.com/): AI SDR for B2B founders: finds hot leads (buying signals, post engagers, profile visitors), follows up on LinkedIn, email and WhatsApp, and an AI setter books the meetings — 14-day free trial, starts at 97€/mo
 - [secuveri](https://secuveri.com): Identity and age verification API for SaaS sign-ups: ID document and NFC chip checks, liveness selfie with face match, sanctions/PEP screening, signed webhook results, EU data hosting — free sandbox and 50 free verifications/month, age checks from CHF 0.29
+- [VideoTranslator.org](https://videotranslator.org/): Browser workspace for localizing SaaS product demos, onboarding videos, and tutorials (up to 2 hours / 2 GB, 31 languages) with editable bilingual SRT/VTT/ASS subtitles, burned-in MP4 export, and optional AI voice dubbing; also includes a free [AI SRT Translator](https://videotranslator.org/tools/srt-translator) — 100 signup credits + 2-minute preview, pay-as-you-go packs from $2 (non-expiring)
 
 
 ### Complete Full-stack Boilerplates
