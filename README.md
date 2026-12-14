@@ -627,6 +627,7 @@ When choosing an analytics tool, there are 2 core business models to evaluate: s
 - [Clicky](https://clicky.com/): It shows how visitors interact with the site. You can see which pages they visit before signing up for a newsletter. Or how many days it takes for them to go from discovering the blog to buying a product. — free plan
 - [Splitbee](https://splitbee.io/): Analytics with A/B testing capabilities. User explorer, funnel builder — free plan for up to 1000 monthly users.
 - [Plausible](https://plausible.io/): Simple, privacy compliant, great dashboard — 6$/mo
+- [TrustAnalytics](https://www.trustcomponent.com/en/products/analytics): Hosted in the EU, with cookieless page views, custom events and goals. — free for one site and 10,000 page views and events per month
 - [Amplitude](https://amplitude.com/behavioral-analytics-platform): Behavioral Analytics platform. Comparable to Google Analytics and has a lot of features. — free plan
 - [Toasted Analytics](https://toastedanalytics.com): Simple. Tracks pageviews and events. Only 3kb tracker file. Has API access included. — starts at 3.5$/mo
 - [Panelbear](https://panelbear.com): Powerful, privacy-friendly analytics to grow your website. — free plan
