@@ -697,6 +697,7 @@ Most of these tools offer great free plans (up to 50k$ processed for free).
 - [MimikFlow](https://mimikflow.com/): AI SDR for B2B founders: finds hot leads (buying signals, post engagers, profile visitors), follows up on LinkedIn, email and WhatsApp, and an AI setter books the meetings — 14-day free trial, starts at 97€/mo
 - [secuveri](https://secuveri.com): Identity and age verification API for SaaS sign-ups: ID document and NFC chip checks, liveness selfie with face match, sanctions/PEP screening, signed webhook results, EU data hosting — free sandbox and 50 free verifications/month, age checks from CHF 0.29
 - [SaasExit Desk](https://saasexit.windseed.app/): Browser-local Micro-SaaS exit valuation calculator estimating SDE/ARR multiples, 0–100 operating readiness score, SDE add-backs, and founder equity waterfall without uploading financials — free core calculators (no signup), optional $49 one-time Pro report
+- [Vaneform](https://vaneform.com): Website traffic and domain intelligence checker, REST API, Bulk Traffic API, and hosted MCP server (monthly visits, traffic sources, top countries, RDAP/WHOIS, and keyword research) — free tier (100 credits/mo with API/MCP key), Pro $12/mo or $99/yr, Bulk API packs from $10/8k domains
 
 
 ### Complete Full-stack Boilerplates
