@@ -698,6 +698,8 @@ Most of these tools offer great free plans (up to 50k$ processed for free).
 - [secuveri](https://secuveri.com): Identity and age verification API for SaaS sign-ups: ID document and NFC chip checks, liveness selfie with face match, sanctions/PEP screening, signed webhook results, EU data hosting — free sandbox and 50 free verifications/month, age checks from CHF 0.29
 - [SaasExit Desk](https://saasexit.windseed.app/): Browser-local Micro-SaaS exit valuation calculator estimating SDE/ARR multiples, 0–100 operating readiness score, SDE add-backs, and founder equity waterfall without uploading financials — free core calculators (no signup), optional $49 one-time Pro report
 
+- [SeedTopic](https://seedtopic.com/en/home): Self-serve Reddit marketing platform for SaaS and startups with pre-post subreddit rule & flair checks, logged-out visibility verification, 48-hour retention refund guarantee, and 24/48/72h view screenshots — free sign-up and rule pre-check, pay-per-use credits (18/post, 5/comment)
+
 
 ### Complete Full-stack Boilerplates
 
