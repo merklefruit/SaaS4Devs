@@ -697,6 +697,7 @@ Most of these tools offer great free plans (up to 50k$ processed for free).
 - [MimikFlow](https://mimikflow.com/): AI SDR for B2B founders: finds hot leads (buying signals, post engagers, profile visitors), follows up on LinkedIn, email and WhatsApp, and an AI setter books the meetings — 14-day free trial, starts at 97€/mo
 - [secuveri](https://secuveri.com): Identity and age verification API for SaaS sign-ups: ID document and NFC chip checks, liveness selfie with face match, sanctions/PEP screening, signed webhook results, EU data hosting — free sandbox and 50 free verifications/month, age checks from CHF 0.29
 - [SaasExit Desk](https://saasexit.windseed.app/): Browser-local Micro-SaaS exit valuation calculator estimating SDE/ARR multiples, 0–100 operating readiness score, SDE add-backs, and founder equity waterfall without uploading financials — free core calculators (no signup), optional $49 one-time Pro report
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com): Zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`) and 5 `SKILL.md` agent workflows providing 37 informational clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, ADAG HbA1c), 41 free web clinical tools, and a 15-language health library — free (CC BY 4.0)
 
 
 ### Complete Full-stack Boilerplates
