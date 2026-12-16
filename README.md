@@ -674,6 +674,7 @@ Most of these tools offer great free plans (up to 50k$ processed for free).
 
 ### Miscellaneous Tools & Services
 
+- [Muart API](https://muart.ai/) - Unified pay-as-you-go multimodal AI media API gateway (image, video, speech, 3D) and remote MCP server for developers and SaaS products.
 - [Baremetrics](https://baremetrics.com): Revenue tracking service — starts at 50$/mo
 - [ChartMogul](https://chartmogul.com): Subscription analytics, revenue recognition — free plan
 - [LoginRadius](https://www.loginradius.com): User Authentication Solution — free plan
