@@ -386,6 +386,8 @@ _Sources: [MVP vs MLP](https://tinytracker.co/blog/minimum-viable-product-vs-min
 
 ## 🚀 Pre-Launch & Launch
 
+- [LaunchFilter](https://launchfilter.com) - Filter 400+ SaaS & AI launch directories by Domain Rating, traffic, and no-badge requirements to plan your launch distribution.
+
 ### How to Build Buzz & Backlinks on a Bootstrap Budget (by [Irina Nica)](https://microconf-vault.webflow.io/?tags=launching&search=irina%20nica)
 
 ### Here's what I've learned about launching online products (by [David Perell](https://twitter.com/david_perell/status/1246897903387344896))
