@@ -613,6 +613,8 @@ These articles are useful for getting ideas and advice on key aspects of web des
 
 # 🛠 Tools used by bootstrapped founders
 
+> These lists are not open to self-promotion. If you built the product, don't submit it. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 - [Free for dev](https://github.com/ripienaar/free-for-dev): A collection of services for developers that offer a free plan.
 
 ### Analytics and Tracking
@@ -984,8 +986,7 @@ I've collected all this information over time. I'm trying my best to credit ever
 
 # 🎳 Contributions
 
-If you'd like to add something to this document, please do by contacting me by email.
-Feel free to send PRs here on GitHub too.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a PR. Fixes, dead-link removals, and founder stories are welcome. Self-promotion is not: PRs that add your own product to the tools lists are closed without review.
 
 Email: [nicksmavic@gmail.com](mailto:nicksmavic@gmail.com)
 
