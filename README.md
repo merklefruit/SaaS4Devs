@@ -699,6 +699,7 @@ Most of these tools offer great free plans (up to 50k$ processed for free).
 - [SaasExit Desk](https://saasexit.windseed.app/): Browser-local Micro-SaaS exit valuation calculator estimating SDE/ARR multiples, 0–100 operating readiness score, SDE add-backs, and founder equity waterfall without uploading financials — free core calculators (no signup), optional $49 one-time Pro report
 - [Magic Hour](https://magichour.ai/): Browser-based AI video, image, and audio creation and editing platform (image-to-video, lip sync, talking photos, face swap, AI image editor) for product demos and marketing assets, plus a REST API and SDKs for developer integrations — free tier with starter credits, paid plans from $19/mo ($12/mo billed yearly)
 
+- [Onyxcine PDF](https://onyxcine.com/pdf): Convert Markdown, HTML, URLs, or JSON templates into crisp PDFs and 1200x630 OG cards without headless Chrome — free browser converter + 50 free API/MCP renders per month
 
 ### Complete Full-stack Boilerplates
 
