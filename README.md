@@ -630,6 +630,7 @@ When choosing an analytics tool, there are 2 core business models to evaluate: s
 - [Amplitude](https://amplitude.com/behavioral-analytics-platform): Behavioral Analytics platform. Comparable to Google Analytics and has a lot of features. — free plan
 - [Toasted Analytics](https://toastedanalytics.com): Simple. Tracks pageviews and events. Only 3kb tracker file. Has API access included. — starts at 3.5$/mo
 - [Panelbear](https://panelbear.com): Powerful, privacy-friendly analytics to grow your website. — free plan
+- [Agnost AI](https://agnost.ai/): Analytics and evals for the AI agents and chatbots inside your product: judges every conversation from OpenTelemetry traces, shows what users ask for and where the agent fails, and runs evals as a CI check on pull requests. Free plan, Pro from 499$/mo.
 
 ### Feedback collection and Feature requests
 
