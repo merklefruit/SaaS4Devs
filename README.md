@@ -698,6 +698,7 @@ Most of these tools offer great free plans (up to 50k$ processed for free).
 - [secuveri](https://secuveri.com): Identity and age verification API for SaaS sign-ups: ID document and NFC chip checks, liveness selfie with face match, sanctions/PEP screening, signed webhook results, EU data hosting — free sandbox and 50 free verifications/month, age checks from CHF 0.29
 - [SaasExit Desk](https://saasexit.windseed.app/): Browser-local Micro-SaaS exit valuation calculator estimating SDE/ARR multiples, 0–100 operating readiness score, SDE add-backs, and founder equity waterfall without uploading financials — free core calculators (no signup), optional $49 one-time Pro report
 - [Magic Hour](https://magichour.ai/): Browser-based AI video, image, and audio creation and editing platform (image-to-video, lip sync, talking photos, face swap, AI image editor) for product demos and marketing assets, plus a REST API and SDKs for developer integrations — free tier with starter credits, paid plans from $19/mo ($12/mo billed yearly)
+- [Verified Paid Micro-SaaS 2026 Dataset](https://github.com/WooodHead/verified-paid-micro-saas-2026): Open MIT CSV/JSON sample dataset and Python analyzer of verified solo-buildable paid micro-SaaS products and browser extensions with live pricing tiers, billing models, and traffic metrics — free MIT sample (30 rows), optional $19 full 500-product CSV
 
 
 ### Complete Full-stack Boilerplates
@@ -726,7 +727,6 @@ Most SaaS have a lot of common boilerplate, like marketing pages, login/signup f
 - [Bookstack](https://boostack.io) — NodeJS + Vue — 500$
 - [useRocket](https://userocket.herokuapp.com) — NodeJS + React — 160$
 - [Nextless JS](https://nextlessjs.com) — React + NodeJS with Serverless — 499$
-- **[Verified Paid Micro-SaaS 2026 Dataset](https://github.com/WooodHead/verified-paid-micro-saas-2026)** - Open MIT CSV/JSON sample dataset & Python analyzer of verified solo-buildable paid micro-SaaS and extensions with real pricing tiers and traffic metrics.
 
 ---
 
