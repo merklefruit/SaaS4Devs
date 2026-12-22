@@ -698,6 +698,7 @@ Most of these tools offer great free plans (up to 50k$ processed for free).
 - [secuveri](https://secuveri.com): Identity and age verification API for SaaS sign-ups: ID document and NFC chip checks, liveness selfie with face match, sanctions/PEP screening, signed webhook results, EU data hosting — free sandbox and 50 free verifications/month, age checks from CHF 0.29
 - [SaasExit Desk](https://saasexit.windseed.app/): Browser-local Micro-SaaS exit valuation calculator estimating SDE/ARR multiples, 0–100 operating readiness score, SDE add-backs, and founder equity waterfall without uploading financials — free core calculators (no signup), optional $49 one-time Pro report
 - [Magic Hour](https://magichour.ai/): Browser-based AI video, image, and audio creation and editing platform (image-to-video, lip sync, talking photos, face swap, AI image editor) for product demos and marketing assets, plus a REST API and SDKs for developer integrations — free tier with starter credits, paid plans from $19/mo ($12/mo billed yearly)
+- [Madae Studio Free Ad Math Calculators](https://hmadae.github.io/tools/): Fifteen free browser calculators for e-commerce ad math and landing page diagnostics — break-even ROAS, ad test budget, creative fatigue, an 18-check landing page CRO checker, UTM naming, and a Meta vs GA4 attribution discrepancy checker — free, no signup
 
 
 ### Complete Full-stack Boilerplates
