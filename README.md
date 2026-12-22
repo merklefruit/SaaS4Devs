@@ -630,6 +630,7 @@ When choosing an analytics tool, there are 2 core business models to evaluate: s
 - [Amplitude](https://amplitude.com/behavioral-analytics-platform): Behavioral Analytics platform. Comparable to Google Analytics and has a lot of features. — free plan
 - [Toasted Analytics](https://toastedanalytics.com): Simple. Tracks pageviews and events. Only 3kb tracker file. Has API access included. — starts at 3.5$/mo
 - [Panelbear](https://panelbear.com): Powerful, privacy-friendly analytics to grow your website. — free plan
+- [SearchBastion](https://searchbastion.com/en): Unified SEO/GEO audit and traffic-quality analytics that scores clicks (0-100), flags bot/VPN/datacenter click fraud, and brings GSC, GA4, Clarity, and Cloudflare metrics into one dashboard. Includes 17+ free no-signup SEO/GEO tools. — free plan during beta
 
 ### Feedback collection and Feature requests
 
