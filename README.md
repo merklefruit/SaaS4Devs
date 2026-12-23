@@ -698,6 +698,7 @@ Most of these tools offer great free plans (up to 50k$ processed for free).
 - [secuveri](https://secuveri.com): Identity and age verification API for SaaS sign-ups: ID document and NFC chip checks, liveness selfie with face match, sanctions/PEP screening, signed webhook results, EU data hosting — free sandbox and 50 free verifications/month, age checks from CHF 0.29
 - [SaasExit Desk](https://saasexit.windseed.app/): Browser-local Micro-SaaS exit valuation calculator estimating SDE/ARR multiples, 0–100 operating readiness score, SDE add-backs, and founder equity waterfall without uploading financials — free core calculators (no signup), optional $49 one-time Pro report
 - [Magic Hour](https://magichour.ai/): Browser-based AI video, image, and audio creation and editing platform (image-to-video, lip sync, talking photos, face swap, AI image editor) for product demos and marketing assets, plus a REST API and SDKs for developer integrations — free tier with starter credits, paid plans from $19/mo ($12/mo billed yearly)
+- [Site Access Check](https://siteaccesscheck.com/): WCAG 2.2 accessibility scan of any URL with axe-core in a real headless browser, violations counted by severity, plus a free accessibility statement generator, for SaaS teams preparing for the European Accessibility Act (EAA, BFSG) or ADA - free scan without account, full report 49 EUR, weekly monitoring 19 EUR/mo
 
 
 ### Complete Full-stack Boilerplates
