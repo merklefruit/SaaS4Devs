@@ -665,6 +665,7 @@ Most of these tools offer great free plans (up to 50k$ processed for free).
 - [AgentaOS](https://agentaos.ai/): merchant of record that handles VAT where it applies and pays out to your bank in EUR or USD, no company needed — % fee
 - [Chargebee](https://www.chargebee.com/): revenue operation for SaaS — free plan
 - [Billsby](https://www.billsby.com/): easy and accurate billing — free plan
+- [Plandalf](https://plandalf.com/): adds a checkout to your own website for subscriptions, payment plans and one-time sales, with order bumps and upsells. Payments go to your own Stripe account — free for your first $2k in sales, then from $25/mo
 - [Superpayit](https://superpayit.com/): built on top of Stripe to be easier to use. — % fee
 - [2checkout](https://go.2checkout.com/): smart subscription management suite — % fee
 - [Xero](https://www.xero.com/): Online accounting software for small businesses — starts at 20$/mo
