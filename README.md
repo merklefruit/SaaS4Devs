@@ -650,6 +650,7 @@ Getting feedback early on is crucial for your SaaS business. Here's a list of fe
 - [Noora](https://noorahq.com): centralized product feedback solution to collect and act on feedback from customers — starts at 9$/mo
 - [Loopliz](https://loopliz.com): Product voting, feedback, bug reporting, and roadmaps - starts at 12$/mo
 - [Pulse](https://pulsecorp.co): AI-moderated market research platform that runs customer interviews at scale — free trial
+- [QuestionPunk](https://www.questionpunk.com/): Surveys and AI-moderated interviews that ask follow-up questions by text or voice — free plan
 
 ### Recurring Payment Platforms
 
