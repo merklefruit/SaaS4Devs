@@ -726,6 +726,7 @@ Most SaaS have a lot of common boilerplate, like marketing pages, login/signup f
 - [Bookstack](https://boostack.io) — NodeJS + Vue — 500$
 - [useRocket](https://userocket.herokuapp.com) — NodeJS + React — 160$
 - [Nextless JS](https://nextlessjs.com) — React + NodeJS with Serverless — 499$
+- [PayOnceKit](https://kit.xiaomidi.fun/) — Astro + Cloudflare Pages + Offline WebCrypto Licensing (MIT core free) — 79$
 
 ---
 
