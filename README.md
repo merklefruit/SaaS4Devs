@@ -681,6 +681,7 @@ Most of these tools offer great free plans (up to 50k$ processed for free).
 - [HumanPen](https://humanpen.net/): Document-level AI humanize (DOCX/PPTX/TXT), translation (12 languages), condensing, citation format correction (12 styles), and research project workflows — 100 signup credits + credit-based pricing
 - [Notion](https://www.notion.so/): All-in-one workspace. Notes, checklists, timelines, etc. — free plan
 - [Quaderno](https://quaderno.io): Simple Worldwide Sales Tax Reporting, handles invoices & VAT — starts at 50$/mo
+- [Amazon EU/UK VAT Invoice Auditor](https://amazon-vat.metamirror.club/?utm_source=github&utm_medium=directory&utm_campaign=merklefruit_saas4devs_20261229): Local-first Chrome extension & [CLI audit workpaper kit](https://github.com/ldc861117/amazon-vat-auditor-site/releases/tag/v1.1.4) for EU/UK Amazon VAT invoice PDFs, German E-Rechnung, and Xero/DATEV/Lexoffice export — free tier + $19 one-time ([Chrome Web Store](https://chromewebstore.google.com/detail/ligpmhcimochonjakjcbgohdoojckjgg?utm_source=github&utm_medium=directory&utm_campaign=merklefruit_saas4devs_20261229))
 - [HelpHero](https://helphero.co): No-code intuitive user onboarding tours — starts at 25$/mo
 - [GetTerms](https://getterms.io): A simple privacy policy generator for businesses — free plan
 - [ShipLegal](https://ship-legal.vercel.app): Generate privacy policies, terms of service & cookie policies for SaaS products. AI/LLM clauses, GDPR/CCPA — free plan
